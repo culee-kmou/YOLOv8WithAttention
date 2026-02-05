@@ -1,0 +1,8 @@
+path: /data/harim/논문자료1 - 코드/yolo_dataset
+train: images/train
+val: images/val
+
+nc: 2
+names:
+  0: fishingboat
+  1: ship

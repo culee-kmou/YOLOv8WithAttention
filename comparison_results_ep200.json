@@ -1,0 +1,237 @@
+[
+  {
+    "model": "Baseline",
+    "epochs": 200,
+    "precision": 0.8725034363819067,
+    "recall": 0.7386813998464483,
+    "f1": 0.8000349125257996,
+    "map50": 0.8036208798396565,
+    "map": 0.5855313915843281,
+    "avg_train_loss": 2.82448945,
+    "avg_val_loss": 3.5335373,
+    "final_train_loss": 1.8541400000000001,
+    "final_val_loss": 2.96213,
+    "classes": [
+      "fishingboat",
+      "ship"
+    ],
+    "per_class_metrics": {},
+    "confusion_matrix": {
+      "fishingboat": {
+        "TP": 155,
+        "FP": 51,
+        "TN": 61,
+        "FN": 28,
+        "precision": 0.7524271844660194,
+        "recall": 0.8469945355191257,
+        "f1": 0.7969151670951157
+      },
+      "ship": {
+        "TP": 44,
+        "FP": 10,
+        "TN": 233,
+        "FN": 8,
+        "precision": 0.8148148148148148,
+        "recall": 0.8461538461538461,
+        "f1": 0.830188679245283
+      }
+    },
+    "val_map_std": 0.11357965053107004,
+    "val_loss_std": 1.2022150990225127,
+    "best_epoch": 181,
+    "best_map50": 0.82155,
+    "params": 3011238,
+    "training_time_sec": 2968.567681312561,
+    "training_time_str": "0h 49m 28s",
+    "params_per_map": 5142743.913101236,
+    "time_per_map": 5069.869393817169
+  },
+  {
+    "model": "CA",
+    "epochs": 200,
+    "precision": 0.9347432284421402,
+    "recall": 0.7040462544929365,
+    "f1": 0.8031568126964796,
+    "map50": 0.8261211059364149,
+    "map": 0.6127410965671202,
+    "avg_train_loss": 2.8290835999999997,
+    "avg_val_loss": 3.59075455,
+    "final_train_loss": 1.83217,
+    "final_val_loss": 2.7686,
+    "classes": [
+      "fishingboat",
+      "ship"
+    ],
+    "per_class_metrics": {},
+    "confusion_matrix": {
+      "fishingboat": {
+        "TP": 149,
+        "FP": 57,
+        "TN": 63,
+        "FN": 26,
+        "precision": 0.7233009708737864,
+        "recall": 0.8514285714285714,
+        "f1": 0.7821522309711286
+      },
+      "ship": {
+        "TP": 42,
+        "FP": 12,
+        "TN": 232,
+        "FN": 9,
+        "precision": 0.7777777777777778,
+        "recall": 0.8235294117647058,
+        "f1": 0.7999999999999999
+      }
+    },
+    "val_map_std": 0.1260499461689294,
+    "val_loss_std": 1.3708936615193017,
+    "best_epoch": 164,
+    "best_map50": 0.83411,
+    "params": 3036710,
+    "training_time_sec": 2989.050374984741,
+    "training_time_str": "0h 49m 49s",
+    "params_per_map": 4955943.084302909,
+    "time_per_map": 4878.162068336668
+  },
+  {
+    "model": "CBAM",
+    "epochs": 200,
+    "precision": 0.8842376904965745,
+    "recall": 0.7382834501872071,
+    "f1": 0.804695897706776,
+    "map50": 0.8051304831588516,
+    "map": 0.5779603147090157,
+    "avg_train_loss": 2.8717649499999998,
+    "avg_val_loss": 3.5980352500000006,
+    "final_train_loss": 1.87409,
+    "final_val_loss": 3.0155600000000002,
+    "classes": [
+      "fishingboat",
+      "ship"
+    ],
+    "per_class_metrics": {},
+    "confusion_matrix": {
+      "fishingboat": {
+        "TP": 154,
+        "FP": 52,
+        "TN": 62,
+        "FN": 36,
+        "precision": 0.7475728155339806,
+        "recall": 0.8105263157894737,
+        "f1": 0.7777777777777778
+      },
+      "ship": {
+        "TP": 43,
+        "FP": 11,
+        "TN": 241,
+        "FN": 9,
+        "precision": 0.7962962962962963,
+        "recall": 0.8269230769230769,
+        "f1": 0.8113207547169811
+      }
+    },
+    "val_map_std": 0.11638819907774157,
+    "val_loss_std": 1.1816469487469332,
+    "best_epoch": 163,
+    "best_map50": 0.80499,
+    "params": 3037126,
+    "training_time_sec": 2984.71205329895,
+    "training_time_str": "0h 49m 44s",
+    "params_per_map": 5254904.052588965,
+    "time_per_map": 5164.21625730766
+  },
+  {
+    "model": "CA_CLIP",
+    "epochs": 200,
+    "precision": 0.8364724257734153,
+    "recall": 0.7242898238043869,
+    "f1": 0.7763494613539527,
+    "map50": 0.7741677217906526,
+    "map": 0.5702297478630203,
+    "avg_train_loss": 3.1940946500000003,
+    "avg_val_loss": NaN,
+    "final_train_loss": 2.0157,
+    "final_val_loss": 3.09849,
+    "classes": [
+      "fishingboat",
+      "ship"
+    ],
+    "per_class_metrics": {},
+    "confusion_matrix": {
+      "fishingboat": {
+        "TP": 148,
+        "FP": 58,
+        "TN": 60,
+        "FN": 33,
+        "precision": 0.7184466019417476,
+        "recall": 0.8176795580110497,
+        "f1": 0.764857881136951
+      },
+      "ship": {
+        "TP": 41,
+        "FP": 13,
+        "TN": 236,
+        "FN": 9,
+        "precision": 0.7592592592592593,
+        "recall": 0.82,
+        "f1": 0.7884615384615384
+      }
+    },
+    "val_map_std": 0.12492066817359528,
+    "val_loss_std": NaN,
+    "best_epoch": 173,
+    "best_map50": 0.78538,
+    "params": 3587686,
+    "training_time_sec": 3795.8078932762146,
+    "training_time_str": "1h 3m 15s",
+    "params_per_map": 6291650.01202608,
+    "time_per_map": 6656.629029792458
+  },
+  {
+    "model": "CBAM_CLIP",
+    "epochs": 200,
+    "precision": 0.8252025619362036,
+    "recall": 0.7019956850053938,
+    "f1": 0.7586292596847961,
+    "map50": 0.7511777425262609,
+    "map": 0.5392964942309773,
+    "avg_train_loss": 3.33945625,
+    "avg_val_loss": NaN,
+    "final_train_loss": 2.09144,
+    "final_val_loss": 3.09633,
+    "classes": [
+      "fishingboat",
+      "ship"
+    ],
+    "per_class_metrics": {},
+    "confusion_matrix": {
+      "fishingboat": {
+        "TP": 137,
+        "FP": 69,
+        "TN": 65,
+        "FN": 46,
+        "precision": 0.6650485436893204,
+        "recall": 0.7486338797814208,
+        "f1": 0.7043701799485862
+      },
+      "ship": {
+        "TP": 43,
+        "FP": 11,
+        "TN": 251,
+        "FN": 12,
+        "precision": 0.7962962962962963,
+        "recall": 0.7818181818181819,
+        "f1": 0.7889908256880734
+      }
+    },
+    "val_map_std": 0.11807789261462115,
+    "val_loss_std": NaN,
+    "best_epoch": 152,
+    "best_map50": 0.75175,
+    "params": 3588102,
+    "training_time_sec": 3733.0466158390045,
+    "training_time_str": "1h 2m 13s",
+    "params_per_map": 6653301.177335744,
+    "time_per_map": 6922.067277967812
+  }
+]
